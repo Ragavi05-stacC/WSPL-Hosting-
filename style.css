@@ -1,0 +1,352 @@
+/* =========================
+   1. CSS VARIABLES
+========================= */
+
+:root {
+    --primary-color: #17153B;
+    --secondary-color: #F5F6FA;
+    --accent-color: #6C63FF;
+    --text-color: #333344;
+    --heading-color: #17153B;
+    --white: #FFFFFF;
+    --light-purple: #EEEFFF;
+}
+
+/* =========================
+   2. GENERAL STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+p {
+    color: #666678;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--heading-color);
+}
+
+/* =========================
+   3. NAVIGATION BAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    background-color: var(--primary-color);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar img {
+    width: 55px;
+    height: auto;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 23px;
+    margin-right: auto;
+    margin-left: 12px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A9A4FF;
+}
+
+/* =========================
+   4. HERO SECTION
+========================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 65px 7%;
+    background: linear-gradient(120deg, #FFFFFF, #EEEFFF);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* =========================
+   5. BUTTON
+========================= */
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 13px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   6. COMMON SECTIONS
+========================= */
+
+section {
+    padding: 45px 7%;
+    margin: 0;
+}
+
+section h1,
+section h2 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   7. FEATURES SECTION
+========================= */
+
+#features {
+    background-color: var(--white);
+}
+
+#features ul {
+    display: flex;
+    gap: 45px;
+    flex-wrap: wrap;
+    padding-left: 20px;
+}
+
+#features li {
+    font-weight: bold;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* =========================
+   8. PRICING SECTION
+========================= */
+
+#pricing {
+    background-color: var(--secondary-color);
+}
+
+.pricing-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.pricing-container article {
+    flex: 1;
+    background-color: var(--white);
+    padding: 28px 22px;
+    border: 1px solid #E2E2F0;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.pricing-container article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(108, 99, 255, 0.15);
+    border-color: var(--accent-color);
+}
+
+.pricing-container article h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.pricing-container article p {
+    color: var(--accent-color);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.pricing-container article ul {
+    padding-left: 20px;
+    text-align: left;
+}
+
+.pricing-container article li {
+    margin-bottom: 12px;
+    color: #555566;
+}
+
+/* PLAN SELECTION */
+
+#pricing label {
+    display: block;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#plans {
+    padding: 12px;
+    width: 230px;
+    border: 1px solid #CCCCDD;
+    border-radius: 7px;
+    background-color: var(--white);
+    font-size: 15px;
+}
+
+/* =========================
+   9. CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: var(--white);
+}
+
+#contact p {
+    margin: 8px 0;
+}
+
+/* =========================
+   10. FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: var(--primary-color);
+}
+
+footer p {
+    color: var(--white);
+    margin: 0;
+}
+
+/* =========================
+   11. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 100px 5%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .pricing-container {
+        flex-wrap: wrap;
+    }
+
+    .pricing-container article {
+        flex: 1 1 45%;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .logo {
+        margin: 0;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+    }
+
+    .pricing-container article {
+        width: 100%;
+    }
+
+    #features ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
