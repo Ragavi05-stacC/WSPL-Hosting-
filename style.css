@@ -1,3 +1,7 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+
 :root {
     --primary-color: #17153B;
     --secondary-color: #F5F6FA;
@@ -8,6 +12,9 @@
     --light-purple: #EEEFFF;
 }
 
+/* =========================
+   GENERAL STYLING
+========================= */
 
 * {
     box-sizing: border-box;
@@ -22,6 +29,12 @@ body {
     font-family: Arial, sans-serif;
     background-color: var(--secondary-color);
     color: var(--text-color);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 p {
@@ -35,11 +48,17 @@ h3 {
     color: var(--heading-color);
 }
 
+/* =========================
+   NAVIGATION BAR
+========================= */
+
 .navbar {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 15px 7%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px 5%;
     background-color: var(--primary-color);
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
 }
@@ -52,13 +71,16 @@ h3 {
 .logo {
     color: var(--white);
     font-size: 23px;
+    margin: 0;
     margin-right: auto;
     margin-left: 12px;
 }
 
 nav {
     display: flex;
-    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 25px;
 }
 
 nav a {
@@ -72,21 +94,28 @@ nav a:hover {
     color: #A9A4FF;
 }
 
+/* =========================
+   HERO SECTION
+========================= */
+
 .hero {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    gap: 50px;
-    padding: 65px 7%;
+    gap: 30px;
+    padding: 40px 5%;
     background: linear-gradient(120deg, #FFFFFF, #EEEFFF);
+    text-align: center;
 }
 
 .hero-content {
     flex: 1;
+    width: 100%;
 }
 
 .hero-content h1 {
-    font-size: 42px;
+    font-size: 32px;
     line-height: 1.2;
     margin-bottom: 20px;
 }
@@ -98,6 +127,7 @@ nav a:hover {
 
 .hero-image {
     flex: 1;
+    width: 100%;
     text-align: center;
 }
 
@@ -124,8 +154,12 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
+/* =========================
+   COMMON SECTIONS
+========================= */
+
 section {
-    padding: 45px 7%;
+    padding: 35px 5%;
     margin: 0;
 }
 
@@ -136,14 +170,18 @@ section h2 {
     margin-bottom: 20px;
 }
 
+/* =========================
+   FEATURES SECTION
+========================= */
+
 #features {
     background-color: var(--white);
 }
 
 #features ul {
     display: flex;
-    gap: 45px;
     flex-wrap: wrap;
+    gap: 15px 45px;
     padding-left: 20px;
 }
 
@@ -153,20 +191,24 @@ section h2 {
     line-height: 1.8;
 }
 
+/* =========================
+   PRICING SECTION
+========================= */
+
 #pricing {
     background-color: var(--secondary-color);
 }
 
+/* Mobile first: One column */
+
 .pricing-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 25px;
 }
 
 .pricing-container article {
-    flex: 1;
+    min-width: 0;
     background-color: var(--white);
     padding: 28px 22px;
     border: 1px solid #E2E2F0;
@@ -177,7 +219,7 @@ section h2 {
 }
 
 .pricing-container article:hover {
-    transform: translateY(-8px);
+    transform: translateY(-5px);
     box-shadow: 0 12px 25px rgba(108, 99, 255, 0.15);
     border-color: var(--accent-color);
 }
@@ -203,6 +245,8 @@ section h2 {
     color: #555566;
 }
 
+/* Plan selection */
+
 #pricing label {
     display: block;
     margin-top: 25px;
@@ -212,101 +256,17 @@ section h2 {
 
 #plans {
     padding: 12px;
-    width: 230px;
+    width: 100%;
+    max-width: 230px;
     border: 1px solid #CCCCDD;
     border-radius: 7px;
     background-color: var(--white);
     font-size: 15px;
 }
 
-#contact {
-    background-color: var(--white);
-}
-
-#contact p {
-    margin: 8px 0;
-}
-
-footer {
-    text-align: center;
-    padding: 18px;
-    background-color: var(--primary-color);
-}
-
-footer p {
-    color: var(--white);
-    margin: 0;
-}
-
-@media (max-width: 800px) {
-
-    .navbar {
-        flex-wrap: wrap;
-        gap: 15px;
-        padding: 100px 5%;
-    }
-
-    nav {
-        gap: 18px;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding: 40px 5%;
-    }
-
-    .hero-content h1 {
-        font-size: 32px;
-    }
-
-    .pricing-container {
-        flex-wrap: wrap;
-    }
-
-    .pricing-container article {
-        flex: 1 1 45%;
-    }
-}
-
-
-
-@media (max-width: 550px) {
-
-    .navbar {
-        flex-direction: column;
-    }
-
-    .logo {
-        margin: 0;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero-content h1 {
-        font-size: 28px;
-    }
-
-    section {
-        padding: 30px 5%;
-    }
-
-    .pricing-container {
-        flex-direction: column;
-    }
-
-    .pricing-container article {
-        width: 100%;
-    }
-
-    #features ul {
-        flex-direction: column;
-        gap: 10px;
-    }
-}
+/* =========================
+   BUSINESS PLAN HIGHLIGHT
+========================= */
 
 .pricing-container article.business {
     background-color: #000000;
@@ -321,10 +281,8 @@ footer p {
     position: absolute;
     top: 12px;
     left: 10px;
-
     background-color: #321a0c;
     color: orangered;
-
     padding: 5px 12px;
     border-radius: 20px;
     font-weight: bold;
@@ -369,29 +327,129 @@ footer p {
     color: white;
     margin-bottom: 15px;
 }
-.business-footer {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-.choose-btn {
-    background-color: #062b17;
-    color: #00c853;
-    padding: 6px 12px;
-    border-radius: 20px;
-    text-decoration: none;
-    font-weight: bold;
-}
-.arrow-btn {
-    width: 45px;
-    height: 45px;
-    border: 1px solid #333;
-    border-radius: 50%;
-    color: white;
-    text-decoration: none;
-    font-size: 25px;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: var(--white);
+}
+
+#contact p {
+    margin: 8px 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: var(--primary-color);
+}
+
+footer p {
+    color: var(--white);
+    margin: 0;
+}
+
+/* =========================
+   TABLET AND DESKTOP
+   768px AND ABOVE
+========================= */
+
+@media (min-width: 768px) {
+
+    /* Hero side by side */
+
+    .hero {
+        flex-direction: row;
+        text-align: left;
+        padding: 65px 7%;
+        gap: 50px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    /* Three pricing columns */
+
+    .pricing-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Three feature columns */
+
+    #features ul {
+        gap: 45px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+
+}
+
+/* =========================
+   WIDE LAPTOP SCREENS
+========================= */
+
+@media (min-width: 1200px) {
+
+    .navbar {
+        padding: 15px 7%;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 46px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 19px;
+        margin: 0;
+    }
+
+    nav {
+        width: 100%;
+        gap: 12px 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    section h1,
+    section h2 {
+        font-size: 25px;
+    }
+
+    #features ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
 }
