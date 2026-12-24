@@ -379,3 +379,45 @@ footer p {
     }
 
 }
+#calculator {
+    text-align: center;
+}
+
+#calculator label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#calculator input {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    margin: 0 auto 15px;
+    padding: 12px;
+    border: 1px solid #d8b8cc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#calc {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#calc:hover {
+    background-color: #310323;
+}
+
+#total {
+    margin-top: 20px;
+    line-height: 2;
+    font-weight: bold;
+    color: var(--primary-color);
+}
